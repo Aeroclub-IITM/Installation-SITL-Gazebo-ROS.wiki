@@ -72,3 +72,21 @@ Then run the command
 
 After getting SITL and Gazebo window with a drone in it, type help in SITL window.You
 will see various options and commands in SITL.Try to control drone with those.
+
+## Install QGC( Qground Control).
+Download from this [site](https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html#ubuntu)
+
+To open the software -.
+
+` cd <directory it is in>(prob downloads)`
+
+`./QGroundControl.AppImage.`
+
+You will see a drone is connected to it.This is because your SITL gives all data to QGC.
+Now try to arm and takeoff with QGC and observe gazebo.
+
+## Mavros installation
+
+Follow this [site](https://ardupilot.org/dev/docs/ros-install.html) for installing mavros.
+
+If you can see all the outputs i have mentioned you are successful with the installation part.
