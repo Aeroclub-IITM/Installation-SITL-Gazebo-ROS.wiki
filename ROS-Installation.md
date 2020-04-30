@@ -34,11 +34,6 @@ We need a seperate space to work with ROS. Follow the steps in Creating a ROS wo
 
 1. Use catkin build instead of catkin_make.
 
-2. Instead of kinetic you should write melodic and the whole
-
-echo $ROS_PACKAGE_PATH
-/home/youruser/catkin_ws/src:/opt/ros/melodic/shares
-
 * Making a Catkin Package
 
 Now we can have various packages inside our workspace for various purposes.For learning
