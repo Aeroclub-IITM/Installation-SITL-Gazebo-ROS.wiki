@@ -92,3 +92,8 @@ Once the system has been rebooted, you can see that the bootloader will ask whic
 
 **Once the system has been rebooted, you can see that the bootloader will ask which operating system you want to start. Select windows or ubuntu as per your requirement.**
 
+Ubuntu enables various commands in the terminal to perform various action.
+Terminal is similar to command prompt/powershell in windows but in Ubuntu it gives us the
+power to access everything much easier. CTRL+ALT+T to open a new terminal.
+https://techlog360.com/basic-ubuntu-commands-terminal-shortcuts-linux-beginner/
+Check this site to get some of the important commands.
