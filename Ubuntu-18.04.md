@@ -15,7 +15,7 @@ Once you have downloaded the file create a bootable USB disk. To do that have an
    
 2) Open Rufus and you should see something like this.
 
-![rufus](images/rufus.png)
+![rufus](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/rufus.png)
 
 3) Choose your device on the device options and select the iso file on the Boot selection drop down. Next click on start and read all the prompts which open up before continuing. Proceed onto the next steps once the flashing is complete.
 
@@ -25,11 +25,11 @@ Next we need to create space for Ubuntu. We will do this by opening the windows 
 
 1) Start “Disk Management” tool by doing a right click on the Windows start button on the bottom left on the screen and select the “Disk Management” option.
 
-![diskmanagement](images/diskmanagement.png)
+![Diskmanagement](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/diskmanagement.png)
 
 2) Choose the appropriate drive with sufficient storage which you are going to partition and allocate for Ubuntu. Right click on the desired drive and select shrink volume. A window should open as seen.
    
-![shrinkvolume](images/shrink.png)
+![shrink](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/shrink.png)
 
 3) Choose the appropriate size to allocate for Ubuntu and then click on the shrink button.
    
@@ -47,35 +47,36 @@ Another way to open the boot menu is to go to your **windows settings > recovery
 
 The Ubuntu live session has been started. You can try the Ubuntu live session but this live session will be destroyed once you restart your machine so to keep it persistent and we have to install the Ubuntu in our hard disk drive.
 
-
-![ubuntu-try](images/ubuntu-try.png)
+![Ubuntu-try](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/ubuntu-try.png)
 
 4) Click on Install Ubuntu. 
 
 1) After clicking the Install Ubuntu option, a wizard will appear and the Ubuntu installation process has been started. 
    
-![ubuntu-1](images/ubuntu-1.png)
+![ubuntu](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/ubuntu-1.png)
 
 2) Select the language and then press continue.
 The next screen asks “Do you want to install latest updates from Ubuntu server” Select this option if you have a decent internet connection else skip this option and press continue.
 
-![ubuntu-2](images/ubuntu-2.png)
+![2](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/ubuntu-2.png)
 
 3) The next screen will ask, “How do you want to install the Ubuntu”. Select the option to install the “Ubuntu alongside windows boot manager” and click on “Install Now”.
 
-![ubuntu-3](images/ubuntu-3.png)
+![3](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/ubuntu-3.png)
 
 4) A window will appear showing what will happen to your disk. Press continue to proceed with the installation.
 
-![ubuntu-4](images/ubuntu-4.png)
+![4](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/ubuntu-4.png)
 
 5) Now the Ubuntu personalization wizard will be started and will ask your location. Select your location and then press continue.
 
-![ubuntu-5](images/ubuntu-5.png)
+![5](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/ubuntu-5.png)
 
 6) Select your keyboard layout and press continue.
 
-![ubuntu-6](images/ubuntu-6.png)
+![6](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/ubuntu-6.png)
+
+Once the system has been rebooted, you can see that the bootloader will ask which operating system you want to start. Select windows or ubuntu as per your requirement.
 
 7) Next, it will ask the computer name, username and the password to create a default user. Save this password as you will require it in future to use this system. Enter the computer name, username and password and press continue.
 
