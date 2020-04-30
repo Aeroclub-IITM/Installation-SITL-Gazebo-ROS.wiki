@@ -28,7 +28,8 @@ this plugin to make the drone in it react to the wills of FC.
 3. I​mportant :​ Change the github branch you are in.
 If you using gazebo 9 then you have to change it to gazebo9 branch from main.
 Git clone the repo then by git clone ​ https://github.com/SwiftGust/ardupilot_gazebo.git.
-![plugin](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/gazeboardu.png​ ).
+
+![plugin](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/gazeboardu.png)
 
 Then follow these cammands instead of those in site-
 
