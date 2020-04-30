@@ -80,15 +80,15 @@ Once the system has been rebooted, you can see that the bootloader will ask whic
 
 7) Next, it will ask the computer name, username and the password to create a default user. Save this password as you will require it in future to use this system. Enter the computer name, username and password and press continue.
 
-![ubuntu-7](images/ubuntu-7.png)
+![7](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/ubuntu-7.png)
 
 8) The setup will start and copy the files from a USB drive to the actual hard disk drive.
 
-![ubuntu-8](images/ubuntu-8.png)
+![8](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/ubuntu-8.png)
 
 9) Once the setup has been completed, it will ask to reboot the system.
 
-![ubuntu-9](images/ubuntu-9.png)
+![9](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/ubuntu-9.png)
 
 **Once the system has been rebooted, you can see that the bootloader will ask which operating system you want to start. Select windows or ubuntu as per your requirement.**
 
