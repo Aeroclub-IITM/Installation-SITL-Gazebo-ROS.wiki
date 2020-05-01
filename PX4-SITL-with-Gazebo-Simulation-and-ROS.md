@@ -26,7 +26,7 @@ Then in terminal to source these path, type:
 
 Now to get the vehicle, go to the Firmware folder and execute the commands in
 
-[https://dev.px4.io/v1.9.0/en/simulation/gazebo.html​](https://dev.px4.io/v1.9.0/en/simulation/gazebo.html​ )
+https://dev.px4.io/v1.9.0/en/simulation/gazebo.html
 
 Use this roslaunch statement to launch mavros:
 
