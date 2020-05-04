@@ -49,8 +49,6 @@ So first we need to install and make our Laptop compatible for this.
 
 ## Installations
 
-{% page-ref page="Ubuntu-18.04/" %}
-
 [Ubuntu](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/wiki/Ubuntu-18.04)
 
 Just after Ubuntu installation your system will be clean.To install basic neccessities,
