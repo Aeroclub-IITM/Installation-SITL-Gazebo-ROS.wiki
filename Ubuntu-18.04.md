@@ -11,7 +11,7 @@ Open your browser and download the ISO file containing Ubuntu from [here](https:
 
 Once you have downloaded the file create a bootable USB disk. To do that have an empty pendrive (*Note: please backup your files before you format the pendrive*) and flash the ISO file onto the pendrive. To do that install [Rufus](https://rufus.ie/) or any other flashing software.
   
-1) After installing the ISO file and Rufus plug in your pendrive. 
+1) Download iso file for ubuntu 18.04 from [here](http://releases.ubuntu.com/18.04.4/?_ga=2.47301024.602359944.1588704649-253524843.1588704649).After installing the ISO file and Rufus plug in your pendrive. 
    
 2) Open Rufus and you should see something like this.
 
