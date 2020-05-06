@@ -60,7 +60,7 @@ The next screen asks “Do you want to install latest updates from Ubuntu server
 
 ![2](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/ubuntu-2.png)
 
-3) The next screen will ask, “How do you want to install the Ubuntu”. Select the option to install the “Ubuntu alongside windows boot manager” and click on “Install Now”.
+3) The next screen will ask, “How do you want to install the Ubuntu”. Select the option to install the “Ubuntu alongside windows boot manager” and click on “Install Now”. If you prefer to set all partitions yourself, click on something else and give size to swap as 8gb and home as your wish.
 
 ![3](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/ubuntu-3.png)
 
