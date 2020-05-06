@@ -68,7 +68,7 @@ And source them using
  
 Then run the command
 
-`gazebo--verbose iris_ardupilot.world`.
+`gazebo --verbose iris_ardupilot.world`.
 
 After getting SITL and Gazebo window with a drone in it, type help in SITL window.You
 will see various options and commands in SITL.Try to control drone with those.
