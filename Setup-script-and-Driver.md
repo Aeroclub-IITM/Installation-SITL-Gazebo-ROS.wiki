@@ -6,6 +6,8 @@ To install some basic softwares like text editor and to convert your bash termin
 
 To execute the script, open your terminal and write
 
+`chmod +x <name_of_script>`   To convert it into executable
+
 `​ sudo ./<name of the script>`
 
 ## Installation of graphics drivers
