@@ -89,4 +89,20 @@ Now try to arm and takeoff with QGC and observe gazebo.
 
 Follow this [site](https://ardupilot.org/dev/docs/ros-install.html) for installing mavros.
 
+In case you are getting errors like these during catkin build after installing mavros, uninstall mavros and do source installation. 
+
+![mavroserror](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS/blob/master/images/mavroserror.jpeg)
+
+If that also fails ,then : 
+
+Delete mavros and mavlink folders.
+
+`cd catkin_ws`
+
+`rosinstall_generator --rosdistro melodic mavlink | tee /tmp/mavros.rosinstall`
+
+`rosinstall_generator --upstream-development --deps mavros | tee -a /tmp/mavros.rosinstall`
+
+Then proceed with step3 of source installation.
+
 If you can see all the outputs i have mentioned you are successful with the installation part.
