@@ -56,3 +56,16 @@ Then to launch ros with px4 sitl gazebo,
 
 Now type, rostopic list to see the additional ros topics. From there we can take outputs
 of sensors.
+
+## Install QGC( Qground Control).
+Download from this [site](https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html#ubuntu)
+
+To open the software -.
+
+` cd <directory it is in>(prob downloads)`
+
+`./QGroundControl.AppImage.`
+
+You will see a drone is connected to it.This is because your SITL gives all data to QGC.
+Now try to arm and takeoff with QGC and observe gazebo.
+
