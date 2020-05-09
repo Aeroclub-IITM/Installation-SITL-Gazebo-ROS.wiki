@@ -1,10 +1,10 @@
 ## Ardupilot
 
-* To launch SITL run this from home.
+* To launch SITL, run this from home.
 
 `sim_vehicle.py -v ArduCopter -f gazebo-iris  -m --mav10 --map --console -I0`
 
-* To launch gazebo run this from home.
+* To launch gazebo, run this from home.
 
 `gazebo --verbose iris_ardupilot.world ` 
 
