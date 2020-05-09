@@ -51,3 +51,11 @@ Follow the steps in ROS tutorial
 For more information and understanding read
 https://www.cse.sc.edu/~jokane/agitr/​ ( Better read after this tutorial series gets over.So you
 can have a recap on what you have been learning)
+
+# Uninstalling ROS
+
+Open a terminal and type 
+
+`sudo apt-get purge '^ros-*' `
+
+This will remove everything regarding ros.
