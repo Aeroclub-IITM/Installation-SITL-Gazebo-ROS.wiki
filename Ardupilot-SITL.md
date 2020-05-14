@@ -78,7 +78,7 @@ Download from this [site](https://docs.qgroundcontrol.com/en/getting_started/dow
 
 To open the software -.
 
-` cd <directory it is in>(prob downloads)`
+` cd <directory it is in>`
 
 `./QGroundControl.AppImage.`
 
