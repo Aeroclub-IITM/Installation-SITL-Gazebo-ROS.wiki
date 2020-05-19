@@ -12,6 +12,15 @@ our terminal zsh.
 
 https://ardupilot.org/dev/docs/setting-up-sitl-on-linux.html
 
+## Some dependencies that might be missing
+
+`sudo pip install -U pymavlink MAVProxy`
+
+`conda install wxpython`
+
+`sudo apt-get install libcanberra-gtk-module`
+
+
 ## Ardupilot-gazebo Plugin
 
 Follow the steps in this [site](https://ardupilot.org/dev/docs/using-gazebo-simulator-with-sitl.html) with reading the instructions below -
